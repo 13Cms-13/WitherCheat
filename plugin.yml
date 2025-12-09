@@ -1,0 +1,13 @@
+name: WitherCheat
+version: 1.0
+main: com.withercheat.WitherCheat
+api-version: 1.21
+depend: [ProtocolLib, LuckPerms]
+commands:
+  wcstatus:
+    description: Check WitherCheat status
+    usage: /wcstatus
+permissions:
+  withercheat.staff:
+    description: Grants access to WitherCheat alerts and commands
+    default: op
